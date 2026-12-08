@@ -16,3 +16,6 @@ libs/
 !README.md
 !docs/*.md
 .venv/
+
+# Local art pipeline: scripts and their outputs stay off GitHub
+tools/mc_convert/
