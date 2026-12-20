@@ -648,6 +648,7 @@
     ]
   },
   "item.water_drop": {
+    "subtitle": "subtitles.mms_arsenal.reload",
     "sounds": [
       {
         "name": "mms_arsenal:item/water_drop/1",
