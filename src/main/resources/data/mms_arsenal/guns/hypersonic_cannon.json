@@ -52,12 +52,12 @@
   "sounds": {
     "ejectorPull": "mms_arsenal:item.assault_rifle.ejector_pull",
     "ejectorRelease": "mms_arsenal:item.assault_rifle.ejector_release",
-    "enchantedFire": "minecraft:entity.warden.sonic_boom",
-    "fire": "minecraft:entity.warden.sonic_boom",
+    "enchantedFire": "mms_arsenal:item.hypersonic_cannon.fire",
+    "fire": "mms_arsenal:item.hypersonic_cannon.fire",
     "preFire": "mms_arsenal:item.hypersonic_cannon.charge",
     "reloadEnd": "minecraft:entity.item_frame.remove_item",
     "reloadLoad": "minecraft:entity.item.pickup",
     "reloadStart": "mms_arsenal:item.hypersonic_cannon.charge",
-    "silencedFire": "minecraft:entity.warden.sonic_boom"
+    "silencedFire": "mms_arsenal:item.hypersonic_cannon.fire"
   }
 }

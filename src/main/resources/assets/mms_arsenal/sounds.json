@@ -507,7 +507,7 @@
     ]
   },
   "item.hypersonic_cannon.charge": {
-    "subtitle": "subtitles.mms_arsenal.fire",
+    "subtitle": "subtitles.mms_arsenal.hypersonic_cannon.charge",
     "sounds": [
       {
         "name": "mms_arsenal:item/hypersonic_cannon/charge1",
@@ -673,6 +673,15 @@
       {
         "name": "mms_arsenal:ui/medal/headshot",
         "stream": true
+      }
+    ]
+  },
+  "item.hypersonic_cannon.fire": {
+    "subtitle": "subtitles.mms_arsenal.hypersonic_cannon.fire",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event"
       }
     ]
   }

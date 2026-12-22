@@ -46,6 +46,7 @@ public final class GunSounds {
         "item.combat_rifle.ejector_pull",
         "item.combat_rifle.ejector_release",
         "item.hypersonic_cannon.charge",
+        "item.hypersonic_cannon.fire",
         "item.light_machine_gun.enchanted_fire",
         "item.light_machine_gun.fire",
         "item.light_machine_gun.silenced_fire",
