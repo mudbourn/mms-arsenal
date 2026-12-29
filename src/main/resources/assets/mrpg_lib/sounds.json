@@ -1,0 +1,58 @@
+{
+  "carve": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.carve",
+    "sounds": [
+      "mrpg_lib:carve"
+    ]
+  },
+  "decapitate_impact": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.decapitate_impact",
+    "sounds": [
+      "mrpg_lib:decapitate_impact"
+    ]
+  },
+  "decapitate_release": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.decapitate_release",
+    "sounds": [
+      "mrpg_lib:decapitate_release"
+    ]
+  },
+  "decapitate_swing": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.decapitate_swing",
+    "sounds": [
+      "mrpg_lib:decapitate_swing"
+    ]
+  },
+  "fist_attack": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.fist_attack",
+    "sounds": [
+      "mrpg_lib:fist_attack"
+    ]
+  },
+  "frost_crackle_long": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.frost_crackle_long",
+    "sounds": [
+      "mrpg_lib:frost_crackle_long"
+    ]
+  },
+  "puncture_charge": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.puncture_charge",
+    "sounds": [
+      "mrpg_lib:puncture_charge"
+    ]
+  },
+  "puncture_impact": {
+    "category": "player",
+    "subtitle": "subtitles.mrpg_lib.puncture_impact",
+    "sounds": [
+      "mrpg_lib:puncture_impact"
+    ]
+  }
+}

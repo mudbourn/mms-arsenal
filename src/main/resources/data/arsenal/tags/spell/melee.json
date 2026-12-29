@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "mrpg_lib:carve",
+      "required": false
+    },
+    {
+      "id": "mrpg_lib:lightning_strike_melee",
+      "required": false
+    },
+    {
+      "id": "mrpg_lib:duelists_focus",
+      "required": false
+    }
+  ]
+}

@@ -38,6 +38,7 @@ public class MmsArsenal implements ModInitializer {
     public void onInitialize() {
         ArmoryComponents.register();
         ArmorySounds.register();
+        info.mudbourn.mmsarsenal.armory.ArsenalSpellSounds.register();
         ArmoryEffects.register();
         ArmoryItems.register();
         ArmoryEvents.register();
