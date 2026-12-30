@@ -41,7 +41,7 @@ public final class ArmoryItems {
         "dragon_slayer",
         DragonSlayerItem::new,
         heavyWeapon(2048).repairable(Items.NETHERITE_INGOT)
-            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(ArmorySkills.DRAGON_SLAYER_SWEEP))
+            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(ArmorySkills.DRAGON_SLAYER_SWEEP, ArmorySkills.CLEAVE))
     );
     public static final Item BLOODLETTER = register(
         "bloodletter",
@@ -56,7 +56,7 @@ public final class ArmoryItems {
             .enchantable(15)
             .component(DataComponents.WEAPON, new Weapon(1, 5.0F))
             .component(ArmoryComponents.USAGES, CrucibleItem.MAX_ENERGY)
-            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(SpellEngineBarrage.SPELL))
+            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(ArmorySkills.FLURRY, SpellEngineBarrage.SPELL))
     );
     public static final Item CRUCIBLE_INACTIVE = register(
         "crucible_inactive",
@@ -73,7 +73,7 @@ public final class ArmoryItems {
         "murasama",
         MurasamaItem::new,
         weapon(1300).repairable(Items.ECHO_SHARD)
-            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(SpellEngineBarrage.SPELL))
+            .component(SpellDataComponents.SPELL_CONTAINER, ArmorySkills.container(ArmorySkills.SWIFT_STRIKES, SpellEngineBarrage.SPELL))
     );
     public static final Item MURASAMA_SHEATHED = register(
         "murasama_sheathed",

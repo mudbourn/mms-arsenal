@@ -2,12 +2,8 @@ package info.mudbourn.mmsarsenal.armory;
 
 import info.mudbourn.mmsarsenal.MmsArsenal;
 import info.mudbourn.mmsarsenal.armory.item.BloodletterItem;
-import info.mudbourn.mmsarsenal.armory.item.CrucibleInactiveItem;
-import info.mudbourn.mmsarsenal.armory.item.CrucibleItem;
 import info.mudbourn.mmsarsenal.armory.item.DragonSlayerItem;
 import info.mudbourn.mmsarsenal.armory.item.EdgeOfExistenceItem;
-import info.mudbourn.mmsarsenal.armory.item.MurasamaItem;
-import info.mudbourn.mmsarsenal.armory.item.MurasamaSheathedItem;
 import info.mudbourn.mmsarsenal.armory.item.OdachiItem;
 import info.mudbourn.mmsarsenal.armory.item.PunisherItem;
 import net.minecraft.resources.Identifier;
@@ -36,11 +32,11 @@ public final class ArmorySkills {
     public static final Identifier SWORDS_RACE = MmsArsenal.id("swords_race");
     public static final Identifier PUNISHER_IGNITE = MmsArsenal.id("punisher_ignite");
     public static final Identifier BLOODLETTER_INFUSE = MmsArsenal.id("bloodletter_infuse");
-    public static final Identifier CRUCIBLE_DOUSE = MmsArsenal.id("crucible_douse");
-    public static final Identifier CRUCIBLE_RELIGHT = MmsArsenal.id("crucible_relight");
     public static final Identifier NON_EXISTENCE = MmsArsenal.id("non_existence");
-    public static final Identifier MURASAMA_SHEATHE = MmsArsenal.id("murasama_sheathe");
-    public static final Identifier MURASAMA_QUICKDRAW = MmsArsenal.id("murasama_quickdraw");
+
+    public static final Identifier CLEAVE = Identifier.fromNamespaceAndPath("rpg_series", "cleave");
+    public static final Identifier FLURRY = Identifier.fromNamespaceAndPath("rpg_series", "flurry");
+    public static final Identifier SWIFT_STRIKES = Identifier.fromNamespaceAndPath("rpg_series", "swift_strikes");
 
     private static final Map<Identifier, Skill> SKILLS = new HashMap<>();
 
@@ -85,11 +81,7 @@ public final class ArmorySkills {
         define(BLOODLETTER_INFUSE, () -> ArmoryItems.BLOODLETTER,
             (player, stack) -> ((BloodletterItem) stack.getItem()).skillReady(player, stack),
             (player, stack) -> ((BloodletterItem) stack.getItem()).toggle(player, stack));
-        define(CRUCIBLE_DOUSE, () -> ArmoryItems.CRUCIBLE, (player, stack) -> true, CrucibleItem::douse);
-        define(CRUCIBLE_RELIGHT, () -> ArmoryItems.CRUCIBLE_INACTIVE, CrucibleInactiveItem::skillReady, CrucibleInactiveItem::relight);
         define(NON_EXISTENCE, () -> ArmoryItems.EDGE_OF_EXISTENCE, (player, stack) -> true, EdgeOfExistenceItem::vanish);
-        define(MURASAMA_SHEATHE, () -> ArmoryItems.MURASAMA, MurasamaItem::skillReady, MurasamaItem::sheathe);
-        define(MURASAMA_QUICKDRAW, () -> ArmoryItems.MURASAMA_SHEATHED, MurasamaSheathedItem::skillReady, MurasamaSheathedItem::quickdraw);
         SpellEvents.CASTING_ATTEMPT.PRE.register(args -> {
             for (Map.Entry<Identifier, Skill> entry : SKILLS.entrySet()) {
                 if (args.spell().is(entry.getKey()) && !entry.getValue().matches(args.caster(), args.caster().getMainHandItem())) {

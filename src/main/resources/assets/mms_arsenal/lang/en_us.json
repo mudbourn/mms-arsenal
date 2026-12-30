@@ -258,14 +258,6 @@
   "spell.mms_arsenal.punisher_ignite.description": "Ignites the engines, empowering the next three strikes.",
   "spell.mms_arsenal.bloodletter_infuse.name": "Blood Infusion",
   "spell.mms_arsenal.bloodletter_infuse.description": "Toggles the blood power-up, spending stored blood while active.",
-  "spell.mms_arsenal.crucible_douse.name": "Douse",
-  "spell.mms_arsenal.crucible_douse.description": "Douses the Crucible so its energy refills.",
-  "spell.mms_arsenal.crucible_relight.name": "Relight",
-  "spell.mms_arsenal.crucible_relight.description": "Relights the Crucible once 3 energy has refilled.",
   "spell.mms_arsenal.non_existence.name": "Non-Existence",
-  "spell.mms_arsenal.non_existence.description": "Fades out of existence for 15 seconds.",
-  "spell.mms_arsenal.murasama_sheathe.name": "Sheathe",
-  "spell.mms_arsenal.murasama_sheathe.description": "Sheathes the blade into an off-hand Gun Sheath.",
-  "spell.mms_arsenal.murasama_quickdraw.name": "Quickdraw",
-  "spell.mms_arsenal.murasama_quickdraw.description": "Fires the blade out of its sheath for an empowered strike; crouch to dash."
+  "spell.mms_arsenal.non_existence.description": "Fades out of existence for 15 seconds."
 }
